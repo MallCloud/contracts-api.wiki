@@ -4,7 +4,7 @@
 
 The ones that do not have any known value can be left out of the query being sent to the server.
 
-Request sent:
+**Request sent**:
 ```
 var notebook_details = {
   'sol_name': '${name}',
@@ -28,7 +28,7 @@ mutation createNotebook(cred: user_cred, details: notebook_details) {
 }
 ```
 
-Response received :
+**Response received** :
 ```
 {
   "created_at": ${value},
