@@ -21,5 +21,6 @@ Contracts-API Documentation
                * [Edit](api-access#Edit)
                * [Delete](api-access#Delete)
                * [Buy](api-access#Buy)
+
 * [References](https://github.com/MallCloud/contracts-api/wiki/References)
 * [Specification](https://github.com/MallCloud/contracts-api/wiki/Specification)
