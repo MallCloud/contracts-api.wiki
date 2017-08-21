@@ -7,7 +7,7 @@ Contracts-API Documentation
 * Blockchain 
      * [Architecture](https://github.com/MallCloud/contracts-api/wiki/Architecture)
      * [Query](https://github.com/MallCloud/contracts-api/wiki/Query)
-            * [Product](Query#Products)
+          * [Product](Query#Products)
      * [Mutation](https://github.com/MallCloud/contracts-api/wiki/Mutation)
      * [GraphQL API Access](https://github.com/MallCloud/contracts-api/wiki/api-access)
 * [References](https://github.com/MallCloud/contracts-api/wiki/References)
