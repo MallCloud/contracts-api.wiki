@@ -44,10 +44,7 @@ var dataset_details = {
   'file': '${file}',
   'description': '${dataset_desc}',
   'price': '${price}',
-  'language': '${lang}',
-  'ensemble': '${ensemble}',
-  'metaensemble': '${metaensemble}',
-  'status': '${status}',
+  'rating': '${rating}',
   'model_graph_id': '${id}'
 };
 
@@ -128,10 +125,7 @@ var details_to_edit = {
   'file': '${file}',
   'description': '${dataset_desc}',
   'price': '${price}',
-  'language': '${lang}',
-  'ensemble': '${ensemble}',
-  'metaensemble': '${metaensemble}',
-  'status': '${status}',
+  'rating': '${rating}',
   'model_graph_id': '${id}'
 };
 
