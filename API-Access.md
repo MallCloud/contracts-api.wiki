@@ -17,7 +17,7 @@ var notebook_details = {
   'model_graph_id': '${id}'
 };
 
-mutation createNotebook(token: ${tokenID}, details: notebook_details) {
+mutation createNotebook(token: ${tokenID}, userid: ${userid}, details: notebook_details) {
   created_at,
   price,
   DIN,
@@ -48,7 +48,7 @@ var dataset_details = {
   'model_graph_id': '${id}'
 };
 
-mutation createDataset(token: ${tokenID}, details: dataset_details) {
+mutation createDataset(token: ${tokenID}, userid: ${userid}, details: dataset_details) {
   created_at,
   price,
   DIN,
@@ -75,7 +75,7 @@ var api_details = {
   'model_graph_id': '${id}'
 };
 
-mutation createAPI(token: ${tokenID}, details: api_details) {
+mutation createAPI(token: ${tokenID}, userid: ${userid}, details: api_details) {
   created_at,
   price,
   DIN,
@@ -107,7 +107,7 @@ var details_to_edit = {
   'model_graph_id': '${id}'
 };
 
-mutation editNotebook(token: ${tokenID}, DIN: '${DIN}', edit: details_to_edit) {
+mutation editNotebook(token: ${tokenID}, userid: ${userid}, DIN: '${DIN}', edit: details_to_edit) {
   DIN,
   price,
 }
@@ -129,7 +129,7 @@ var details_to_edit = {
   'model_graph_id': '${id}'
 };
 
-mutation editDataset(token: ${tokenID}, DIN: '${DIN}', edit: details_to_edit) {
+mutation editDataset(token: ${tokenID}, userid: ${userid}, DIN: '${DIN}', edit: details_to_edit) {
   DIN,
   price,
 }
@@ -147,7 +147,7 @@ var details_to_edit = {
   'model_graph_id': '${id}'
 };
 
-mutation editAPI(token: ${tokenID}, DIN: '${DIN}', edit: details_to_edit) {
+mutation editAPI(token: ${tokenID}, userid: ${userid}, DIN: '${DIN}', edit: details_to_edit) {
   DIN,
   price,
 }
@@ -159,7 +159,7 @@ mutation editAPI(token: ${tokenID}, DIN: '${DIN}', edit: details_to_edit) {
 
 **Request sent**:
 ```
-mutation deleteNotebook(token: ${tokenID}, DIN: '${DIN}') {
+mutation deleteNotebook(token: ${tokenID}, userid: ${userid}, DIN: '${DIN}') {
 }
 ```
 
@@ -167,7 +167,7 @@ mutation deleteNotebook(token: ${tokenID}, DIN: '${DIN}') {
 
 **Request sent**:
 ```
-mutation deleteDataset(token: ${tokenID}, DIN: '${DIN}') {
+mutation deleteDataset(token: ${tokenID}, userid: ${userid}, DIN: '${DIN}') {
 }
 ```
 
@@ -175,7 +175,7 @@ mutation deleteDataset(token: ${tokenID}, DIN: '${DIN}') {
 
 **Request sent**:
 ```
-mutation deleteAPI(token: ${tokenID}, DIN: '${DIN}') {
+mutation deleteAPI(token: ${tokenID}, userid: ${userid}, DIN: '${DIN}') {
 }
 ```
 
@@ -185,7 +185,7 @@ mutation deleteAPI(token: ${tokenID}, DIN: '${DIN}') {
 
 **Request sent**:
 ```
-mutation buyNotebook(token: ${tokenID}, DIN: '${DIN}') {
+mutation buyNotebook(token: ${tokenID}, userid: ${userid}, DIN: '${DIN}') {
   sol_name
   category
   parent
@@ -205,7 +205,7 @@ mutation buyNotebook(token: ${tokenID}, DIN: '${DIN}') {
 
 **Request sent**:
 ```
-mutation buyDataset(token: ${tokenID}, DIN: '${DIN}') {
+mutation buyDataset(token: ${tokenID}, userid: ${userid}, DIN: '${DIN}') {
   description
   language
   ensemble
@@ -218,7 +218,7 @@ mutation buyDataset(token: ${tokenID}, DIN: '${DIN}') {
 
 **Request sent**:
 ```
-mutation buyAPI(token: ${tokenID}, DIN: '${DIN}') {
+mutation buyAPI(token: ${tokenID}, userid: ${userid}, DIN: '${DIN}') {
   description
 }
 ```
