@@ -63,19 +63,19 @@ mutation createDataset(token: ${tokenID}, userid: ${userid}, details: dataset_de
 } 
 ```
 
-## Create API
+## Create TrainedModel
 
 **Request sent**:
 ```
-var api_details = {
+var TrainedModel_details = {
   'sol_name': '${name}',
-  'description': '${api_desc}',
+  'description': '${TrainedModel_desc}',
   'price': '${price}',
   'status': '${status}',
   'model_graph_id': '${id}'
 };
 
-mutation createAPI(token: ${tokenID}, userid: ${userid}, details: api_details) {
+mutation createTrainedModel(token: ${tokenID}, userid: ${userid}, details: TrainedModel_details) {
   created_at,
   price,
   DIN,
@@ -135,19 +135,19 @@ mutation editDataset(token: ${tokenID}, userid: ${userid}, DIN: '${DIN}', edit: 
 }
 ```
 
-## Edit API
+## Edit TrainedModel
 
 **Request sent**:
 ```
 var details_to_edit = {
   'sol_name': '${name}',
-  'description': '${api_desc}',
+  'description': '${TrainedModel_desc}',
   'price': '${price}',
   'status': '${status}',
   'model_graph_id': '${id}'
 };
 
-mutation editAPI(token: ${tokenID}, userid: ${userid}, DIN: '${DIN}', edit: details_to_edit) {
+mutation editTrainedModel(token: ${tokenID}, userid: ${userid}, DIN: '${DIN}', edit: details_to_edit) {
   DIN,
   price,
 }
@@ -171,11 +171,11 @@ mutation deleteDataset(token: ${tokenID}, userid: ${userid}, DIN: '${DIN}') {
 }
 ```
 
-## Delete API
+## Delete TrainedModel
 
 **Request sent**:
 ```
-mutation deleteAPI(token: ${tokenID}, userid: ${userid}, DIN: '${DIN}') {
+mutation deleteTrainedModel(token: ${tokenID}, userid: ${userid}, DIN: '${DIN}') {
 }
 ```
 
@@ -214,11 +214,11 @@ mutation buyDataset(token: ${tokenID}, userid: ${userid}, DIN: '${DIN}') {
 }
 ```
 
-## Buy API
+## Buy TrainedModel
 
 **Request sent**:
 ```
-mutation buyAPI(token: ${tokenID}, userid: ${userid}, DIN: '${DIN}') {
+mutation buyTrainedModel(token: ${tokenID}, userid: ${userid}, DIN: '${DIN}') {
   description
 }
 ```
