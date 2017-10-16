@@ -1,3 +1,21 @@
+## Business Requirements
+The following are the business requirements for BlockChain communication:
+1.  All data, algorithms and ensembles (i.e, Analytic Objects) are registered on blockchain.  Algorithms can be notebooks, predictive matrices, etc.
+2.  All transactions involving use of data, algorithms and ensembles whose state is set to "Publish" shall be registered on chain
+3.  Permission to access an Analytic Object can be granted on a single transaction basis or be granted for a specific RFS
+4. Algorithm use can occur through:
+    * Access to algorithm via API in which the user cannot access the source code (i.e., GraphQL)
+    * Access to execution of a notebook but with no download in encrypted format or using other functions in Kapil's api
+    * Access to source code
+
+5. Data use can occur through:
+    * Access to specific fields in the data.  This requires the field to be linked to the dataset using the hashed version function of Kapil's api; and requires registration of the field on blockchain
+    * Access to data via API in which the user cannot access the file (i.e., GraphQL)
+    * Access to a sample of data via API in which the user cannot access the file (i.e., GraphQL)
+    * Access to dataset
+
+6.  Canonical datasets or notebook templates associated with a solution are registered on chain 
+
 ## Prerequisites:
 
 Sides definition:
