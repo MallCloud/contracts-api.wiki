@@ -60,13 +60,13 @@ Each Solution has a:
 
 1a. Client pays to access Solution and payment added to `SolutionPOOL`
 
-1b. `SolutionContract` is executed/downloaded by client
+1b. Solution is executed/downloaded by client
 
-2. `SolutionContract` registers contribution ('work') of every `NotebookContract`
+2. `SolutionContract` registers `contribution` of every `NotebookContract`in ensemble
 
-3. `SolutionContract` issues `KAI` proportional to total ‘work’ in `SolutionContract`
+3. `SolutionContract` issues `KAI` proportional to total `contribution`and `performance_metric` in `SolutionContract`
 
-4. `SolutionContract` distributes `KAI` to `DataScientistContract`s based on DS's Notebook contribution to `SolutionContract`
+4. `SolutionContract` distributes `KAI` to `DataScientistContract`s proportional to each of DS Notebook's `contribution` and `performance_metric` contained in `SolutionContract`
 
 5. `DataScientistContract` registers `KAI` balance and $ payable (essentially a blockchain registered invoice) 
 
