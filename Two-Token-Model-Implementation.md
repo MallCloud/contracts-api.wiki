@@ -20,8 +20,8 @@
 
 4. **`SolutionContract`**: The `SolutionContract` is a collection of AOs tied to a business problem. The `SolutionContract` registers all relevant client contract terms, and all containing AOs. Each `SolutionContract` is the mediator contract that distributes value from the `SolutionPOOL` to users. The `SolutionContract` does this by creating `KAI` tokens according to the amount of ‘work’ involved in contained AOs and distributes them to the appropriate users. Every Solution has its own instance of `SolutionContract`.
 
-5. `**SolutionPOOL**`: `SolutionPOOL`S register/hold value associated with a `SolutionContract`, which is exchanged for `KAI` tokens. Buying, renting, investing, and submitting work to solutions all increases the size of the POOL. Every `SolutionContract` has its own instance of `SolutionPOOL`.
-6. `**DSContract**`: This is the Data Scientist Smart Contract. `DataScientistContract` holds tokens (`KAI` and `GRIai`) and interacts with `SolutionContract` to record DS contribution and royalty for all `SolutionContract`s. Every DS has their own instance of `DSContract`. 
+5. **`SolutionPOOL`**: `SolutionPOOL`S register/hold value associated with a `SolutionContract`, which is exchanged for `KAI` tokens. Buying, renting, investing, and submitting work to solutions all increases the size of the POOL. Every `SolutionContract` has its own instance of `SolutionPOOL`.
+6. **`DSContract`**: This is the Data Scientist Smart Contract. `DataScientistContract` holds tokens (`KAI` and `GRIai`) and interacts with `SolutionContract` to record DS contribution and royalty for all `SolutionContract`s. Every DS has their own instance of `DSContract`. 
 7. **`iContract`**: This is the investor’s smart contract. `iContract` holds tokens (`KAI` and `GRIDai`) and interacts with `SolutionContract` to record investor stake in solutions and royalty for `SolutionContract`. Every investor has their own instance of `iContract`. 
 
 > **NOTE:**
