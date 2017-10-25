@@ -5,9 +5,9 @@
 1. Leverage control and transparency of blockchain to encourage DS to compete and collaborate 
 2. Create a token (`KAI`) that maintains asset registration and authority, control access, and is the internal credit and instrument of accounting
 3. Create a token (`GRIDai`) that maintains value of AOs to support investment and purchase of license
-4. All Solution Contracts are registered on chain. Information registered on chain includes all Notebooks contained in the solution, each Notebooks contribution to the canonical solution, each Notebooks contribution to the canonical solution + client loaded data, the corresponding `blockchain_address` of each contributing DS, and client contract terms, including client `blockchain_address`, and payment details. 
-5. Be able to show the contribution of every Notebook included in a Solution Contract at any given time, but only register contribution on blockchain when client executes notebook. 
-6. All transactions involving use of Notebooks, whose state is set to “Publish” and are included in Solution Contracts shall be registered on chain 
+4. All Solution Contracts are registered on chain. Information registered on chain includes all Notebooks contained in the solution, each Notebook's `contribution` to the canonical solution, each Notebooks `contribution` to the canonical solution + client loaded data, the corresponding `blockchain_address` of each contributing DS, and client contract terms, including client `blockchain_address`, and payment details. 
+5. Be able to show the `contribution` of every Notebook included in a `SolutionContract` at any given time, but only register `contribution` on blockchain when client executes notebook. 
+6. All transactions involving use of Notebooks, whose state is set to “Publish” and are included in `SolutionContracts` shall be registered on chain 
 
 
 ### Prerequisites: 
@@ -39,7 +39,7 @@ Each User (DS, Customer, Investor) has:
 
 Every DS and Investor has:
 
-* Smart contracts that registers user details (`blockchain_address`), contribution, and amount earned on chain (later will act as a wallet). 
+* Smart contracts that registers user details (`blockchain_address`), `contribution`, and amount earned on chain (later will act as a wallet). 
 
 Every Notebook has:
 
